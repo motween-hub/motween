@@ -38,8 +38,8 @@ Free to try with every feature, on the first 10 seconds of each video. [A licenc
 
 | File | For |
 |---|---|
-| [`Motween-Setup.exe`](../../releases/latest/download/Motween-Setup.exe) | NVIDIA GeForce GTX 16, RTX 20 or newer. Up to 480 fps |
-| [`Motween-Setup-Processor.exe`](../../releases/latest/download/Motween-Setup-Processor.exe) | All other computers. Same quality, much slower, up to 172 fps |
+| [`Motween-Setup.exe`](../../releases/latest/download/Motween-Setup.exe) | NVIDIA GeForce GTX 16, RTX 20 or newer |
+| [`Motween-Setup-Processor.exe`](../../releases/latest/download/Motween-Setup-Processor.exe) | All other computers. Same quality, much slower |
 
 You need 64-bit Windows 10 or 11. Windows may show a warning, because Motween is new and has no paid publisher certificate yet: [how to check your download](https://motween.com/download).
 
