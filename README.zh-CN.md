@@ -38,8 +38,8 @@
 
 | 文件 | 适用于 |
 |---|---|
-| [`Motween-Setup.exe`](../../releases/latest/download/Motween-Setup.exe) | NVIDIA GeForce GTX 16、RTX 20 或更新的显卡，最高 480 fps |
-| [`Motween-Setup-Processor.exe`](../../releases/latest/download/Motween-Setup-Processor.exe) | 其他所有电脑。画质相同，速度慢得多，最高 172 fps |
+| [`Motween-Setup.exe`](../../releases/latest/download/Motween-Setup.exe) | NVIDIA GeForce GTX 16、RTX 20 或更新的显卡 |
+| [`Motween-Setup-Processor.exe`](../../releases/latest/download/Motween-Setup-Processor.exe) | 其他所有电脑。画质相同，速度慢得多 |
 
 需要 64 位 Windows 10 或 11。Motween 是新软件，还没有付费的发布者证书，因此 Windows 可能会弹出警告：[如何核对下载的文件](https://motween.com/zh/download)。
 
