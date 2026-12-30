@@ -36,10 +36,7 @@
 
 每个视频的前 10 秒可免费试用全部功能。[购买授权](https://motween.com/zh/buy)后可转换任意时长的视频。
 
-| 文件 | 适用于 |
-|---|---|
-| [`Motween-Setup.exe`](../../releases/latest/download/Motween-Setup.exe) | NVIDIA GeForce GTX 16、RTX 20 或更新的显卡 |
-| [`Motween-Setup-Processor.exe`](../../releases/latest/download/Motween-Setup-Processor.exe) | 其他所有电脑。画质相同，速度慢得多 |
+[**Motween-Setup.exe**](../../releases/latest/download/Motween-Setup.exe) 适用于所有电脑。如果有 NVIDIA GeForce GTX 16、RTX 20 或更新的显卡，还会一次性下载 1.7 GB，之后 Motween 会快得多。其他电脑由处理器运算。
 
 需要 64 位 Windows 10 或 11。Motween 是新软件，还没有付费的发布者证书，因此 Windows 可能会弹出警告：[如何核对下载的文件](https://motween.com/zh/download)。
 
