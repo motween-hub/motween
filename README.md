@@ -36,10 +36,7 @@ Drop in one video or fifty, choose a frame rate or a multiple of the original, a
 
 Free to try with every feature, on the first 10 seconds of each video. [A licence](https://motween.com/buy) unlocks full length.
 
-| File | For |
-|---|---|
-| [`Motween-Setup.exe`](../../releases/latest/download/Motween-Setup.exe) | NVIDIA GeForce GTX 16, RTX 20 or newer |
-| [`Motween-Setup-Processor.exe`](../../releases/latest/download/Motween-Setup-Processor.exe) | All other computers. Same quality, much slower |
+[**Motween-Setup.exe**](../../releases/latest/download/Motween-Setup.exe) is for every PC. With an NVIDIA GeForce GTX 16, RTX 20 or newer it also downloads 1.7 GB once, and Motween then works much faster. On all other computers the processor does the work.
 
 You need 64-bit Windows 10 or 11. Windows may show a warning, because Motween is new and has no paid publisher certificate yet: [how to check your download](https://motween.com/download).
 
